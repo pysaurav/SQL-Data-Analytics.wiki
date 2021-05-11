@@ -71,3 +71,38 @@ Example:
 *ALTER TABLE cust ADD CONSTRAINT id CHECK (id>0);
 
 *ALTER TABLE cust ADD PRIMARY KEY (id);
+
+
+## FILTERING
+
+
+
+### IN
+
+- Helps to reduce OR conditions
+
+SELECT <col> FROM <TABLENAME> WHERE <condition1> IN (<val1>,<val2>)
+
+### BETWEEN
+
+- Retrieve values within a range
+
+SELECT <col> FROM <TABLENAME> WHERE <condition1> BETWEEN <val1> AND <val2>
+
+### LIKE 
+
+- pattern matching using wildcards
+
+SELECT <col> FROM <TABLENAME> WHERE <col> LIKE <PATTERN>
+
+% : Match any string of any length
+
+_  : Match on single character
+
+A%: Anything that starts with A
+
+%A: Anything that ends with A
+
+A%B: Starts with A and ends with B
+
+AB_C : Starts with AB then there is one character and then there is C
