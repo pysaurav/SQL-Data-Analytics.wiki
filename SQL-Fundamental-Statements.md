@@ -1,0 +1,9 @@
+## SELECT 
+
+SELECT <col1>,<col2> FROM <TABLENAME>
+
+SELECT * FROM <TABLENAME> (Wildcard)
+
+
+
+## SELECT DISTINCT 
